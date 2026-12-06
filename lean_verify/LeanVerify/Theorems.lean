@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms shors_algorithm_classical_paused_fail_closed
+#print axioms shors_algorithm_classical_bad_sig_fail_closed
+#print axioms shors_algorithm_classical_replay_rejected
+#print axioms shors_algorithm_classical_exec_preserves_quota
+end LeanVerify
